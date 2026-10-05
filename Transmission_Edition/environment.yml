@@ -1,0 +1,19 @@
+name: transmission_edition
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.13
+  - pandas=2.3
+  - matplotlib=3.10
+  - seaborn=0.13
+  - numpy=2.3
+  - jupyter
+  - pandas-datareader
+  - plotly
+  - scikit-learn
+  - statsmodels
+  - yfinance
+  - requests
+  - openpyxl
+  - xlrd
