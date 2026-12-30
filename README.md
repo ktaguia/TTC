@@ -17,6 +17,10 @@ Located in `BOJ_Edition/`
 - Market reaction assessment
 - Daily changes visualization
 
+### 3. Swap Edition
+Located in `Swap_Edition/`
+- Starter notebook and Conda environment for swap analysis
+
 ## Requirements
 - Python 3.x
 - Required packages:
